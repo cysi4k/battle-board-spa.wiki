@@ -1,1 +1,1 @@
-Welcome to the battle-board-spa wiki!
+Welcome to BattleBoard wiki!
